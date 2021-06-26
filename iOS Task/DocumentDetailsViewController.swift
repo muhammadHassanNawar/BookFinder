@@ -9,21 +9,24 @@ import UIKit
 
 protocol DocumentDetailsView: AnyObject {
     func showMessage(text: String)
-    func showAuthorsNames(with authorName: [String])
-    func showTitle(with title: String)
+    func getDocumentIsbnsList(with isbns: [String])
+    func getDocumentAuthorsNames(with authorName: [String])
+    func getDocumentTitle(with title: String)
 }
 
 protocol SelectTitleOrAunthorDelegate: AnyObject {
-    func didSelectTitle(title: String)
-    func didSelectAuther(author: String)
+    func didSelectDocumentTitle(title: String)
+    func didSelectDocumentAutherName(author: String)
 }
 
 class DocumentDetailsViewController: UIViewController {
     var presenter: DocumentDetailsPresenter?
+    var isbns: [String] = []
     var authors: [String] = []
     var documentTitle: String = ""
     weak var delegate: SelectTitleOrAunthorDelegate?
     
+    @IBOutlet weak var loadingView: UIActivityIndicatorView!
     @IBOutlet weak var documentDetailsTableView: UITableView! {
         didSet {
             setupTableView()
@@ -32,6 +35,7 @@ class DocumentDetailsViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         self.title = "Document Details"
+        self.setupNavigationBar()
         presenter?.viewDidLoad()
     }
 }
@@ -48,7 +52,7 @@ extension DocumentDetailsViewController: UITableViewDataSource, UITableViewDeleg
         case 1:
             return authors.count
         case 2:
-            return 0
+            return isbns.count
         default:
             return 0
         }
@@ -61,10 +65,10 @@ extension DocumentDetailsViewController: UITableViewDataSource, UITableViewDeleg
     func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
         switch indexPath.section {
         case 0:
-            self.delegate?.didSelectTitle(title: documentTitle)
+            self.delegate?.didSelectDocumentTitle(title: documentTitle)
             self.navigationController?.popViewController(animated: true)
         case 1:
-            self.delegate?.didSelectAuther(author: authors[indexPath.row])
+            self.delegate?.didSelectDocumentAutherName(author: authors[indexPath.row])
             self.navigationController?.popViewController(animated: true)
         default: break
         }
@@ -82,6 +86,7 @@ extension DocumentDetailsViewController: UITableViewDataSource, UITableViewDeleg
             return cell ?? UITableViewCell()
         case 2:
             let cell: CoverTableViewCell? = tableView.dequeueReusableCell(for: index)
+            cell?.configure(isbn: isbns[index.row])
             return cell ?? UITableViewCell()
         default:
             return UITableViewCell()
@@ -122,14 +127,19 @@ extension DocumentDetailsViewController: UITableViewDataSource, UITableViewDeleg
 }
 
 extension DocumentDetailsViewController: DocumentDetailsView {
-    func showTitle(with title: String) {
+    func getDocumentTitle(with title: String) {
         self.documentTitle = title
         self.documentDetailsTableView.reloadSections([0], with: .automatic)
     }
     
-    func showAuthorsNames(with authorName: [String]) {
+    func getDocumentAuthorsNames(with authorName: [String]) {
         self.authors = authorName
         self.documentDetailsTableView.reloadSections([1], with: .automatic)
+    }
+    
+    func getDocumentIsbnsList(with isbns: [String]) {
+        self.isbns = isbns
+        self.documentDetailsTableView.reloadSections([2], with: .automatic)
     }
     
     func showMessage(text: String) {

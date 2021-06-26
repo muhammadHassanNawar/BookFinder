@@ -23,7 +23,29 @@ class DocumentDetailsPresenter {
 
 extension DocumentDetailsPresenter: DocumentDetailsPresenterProtocol {
     func viewDidLoad() {
-        view.showTitle(with: document.title!)
-        view.showAuthorsNames(with: document.authorName!)
+        showDocumentTitle()
+        showDocumentAuthors()
+        showDocumentIsbns()
+    }
+    
+    func showDocumentTitle() {
+        if let title = document.title {
+            view.getDocumentTitle(with: title)
+        }
+    }
+    
+    func showDocumentAuthors() {
+        if let authorName = document.authorName {
+            view.getDocumentAuthorsNames(with: authorName)
+        }
+    }
+    
+    func showDocumentIsbns() {
+        guard let isbns = getFirstFiveIsbns()  else {return }
+        self.view.getDocumentIsbnsList(with: isbns)
+    }
+    
+    func getFirstFiveIsbns() -> [String]? {
+        return document.isbn?.takeElements(elementCount: isbnLimit)
     }
 }

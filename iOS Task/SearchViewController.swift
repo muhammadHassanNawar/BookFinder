@@ -32,6 +32,7 @@ class SearchViewController: UIViewController {
         super.viewDidLoad()
         self.title = "Documents"
         setupSearchBar()
+        self.setupNavigationBar()
     }
 }
 
@@ -142,9 +143,13 @@ extension SearchViewController: UITableViewDataSource, UITableViewDelegate {
 }
 
 extension SearchViewController: SelectTitleOrAunthorDelegate {
-    func didSelectTitle(title: String) {
+    func didSelectDocumentTitle(title: String) {
+        presenter?.didChangeSearchType(searchType: .documentTitleSearch)
+        presenter?.searchBySpecificText(text: title)
     }
     
-    func didSelectAuther(author: String) {
+    func didSelectDocumentAutherName(author: String) {
+        presenter?.didChangeSearchType(searchType: .authorNameSearch)
+        presenter?.searchBySpecificText(text: author)
     }
 }

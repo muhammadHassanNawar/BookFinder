@@ -8,9 +8,13 @@
 import Foundation
 
 struct HostService {
+    static var headers: [String: String] { [:] }
+    
     static func getBaseURL() -> String {
         return "http://openlibrary.org/"
     }
-    static var headers: [String: String] { [:] }
     
+    static func getImageLink(isbn: String) -> String {
+        return "http://covers.openlibrary.org/b/isbn/\(isbn)-L.jpg"
+    }
 }

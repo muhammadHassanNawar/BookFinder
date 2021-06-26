@@ -12,6 +12,8 @@ protocol SearchPresenterProtocol: AnyObject {
     func didClickKeyboardCancelButton()
     func searchBarCancelButtonClicked()
     func didScrollToLast()
+    func didChangeSearchType(searchType: SearchType)
+    func searchBySpecificText(text: String)
 }
 
 class SearchPresenter {
@@ -60,6 +62,20 @@ class SearchPresenter {
 }
 
 extension SearchPresenter: SearchPresenterProtocol {
+    func searchBySpecificText(text: String) {
+        self.view.updateSearchBarText(text: text)
+        self.searchText = text
+        guard !isLoading else { return }
+        view.showLoadingView()
+        loadDocuments(searchType: searchType, searchText: searchText, page: 1) {
+            self.view.hideLoadingView()
+        }
+    }
+    
+    func didChangeSearchType(searchType: SearchType) {
+        self.searchType = searchType
+    }
+    
     func didClickKeyboardCancelButton() {
         cancelSearch()
     }
