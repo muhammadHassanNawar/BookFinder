@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="18122" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="18093"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="SearchViewController" customModule="iOS_Task" customModuleProvider="target">
+            <connections>
+                <outlet property="documentsTableView" destination="dXQ-Hf-Db2" id="Lrp-sY-g68"/>
+                <outlet property="loadingView" destination="bSj-sf-0qf" id="B3j-OY-5a1"/>
+                <outlet property="searchTermsField" destination="G9O-hv-O3d" id="pcK-dM-bcG"/>
+                <outlet property="view" destination="LAh-Dy-9mH" id="awI-Qy-cTQ"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="LAh-Dy-9mH">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <searchBar contentMode="redraw" text="" placeholder="Search .." translucent="NO" translatesAutoresizingMaskIntoConstraints="NO" id="G9O-hv-O3d">
+                    <rect key="frame" x="0.0" y="44" width="414" height="51"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <color key="tintColor" systemColor="labelColor"/>
+                    <textInputTraits key="textInputTraits"/>
+                </searchBar>
+                <tableView clipsSubviews="YES" tag="1" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="dXQ-Hf-Db2">
+                    <rect key="frame" x="0.0" y="95" width="414" height="767"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <color key="separatorColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </tableView>
+                <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="bSj-sf-0qf">
+                    <rect key="frame" x="177" y="418" width="60" height="60"/>
+                    <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="60" id="kOr-Z5-ZXu"/>
+                        <constraint firstAttribute="width" constant="60" id="tFh-D3-SL0"/>
+                    </constraints>
+                    <color key="color" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                            <real key="value" value="3"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </activityIndicatorView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="b0R-ZT-9mz"/>
+            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="dXQ-Hf-Db2" firstAttribute="leading" secondItem="b0R-ZT-9mz" secondAttribute="leading" id="3pz-Ix-5AL"/>
+                <constraint firstItem="dXQ-Hf-Db2" firstAttribute="trailing" secondItem="b0R-ZT-9mz" secondAttribute="trailing" id="456-ML-DJo"/>
+                <constraint firstItem="dXQ-Hf-Db2" firstAttribute="bottom" secondItem="b0R-ZT-9mz" secondAttribute="bottom" id="8cD-1o-QKK"/>
+                <constraint firstItem="G9O-hv-O3d" firstAttribute="top" secondItem="b0R-ZT-9mz" secondAttribute="top" id="EzO-md-zeG"/>
+                <constraint firstItem="bSj-sf-0qf" firstAttribute="centerY" secondItem="LAh-Dy-9mH" secondAttribute="centerY" id="GPP-X6-2s9"/>
+                <constraint firstItem="G9O-hv-O3d" firstAttribute="leading" secondItem="b0R-ZT-9mz" secondAttribute="leading" id="JvM-sR-0Jk"/>
+                <constraint firstItem="G9O-hv-O3d" firstAttribute="trailing" secondItem="b0R-ZT-9mz" secondAttribute="trailing" id="KCF-oS-smg"/>
+                <constraint firstItem="bSj-sf-0qf" firstAttribute="centerX" secondItem="LAh-Dy-9mH" secondAttribute="centerX" id="UK1-il-06o"/>
+                <constraint firstItem="dXQ-Hf-Db2" firstAttribute="top" secondItem="G9O-hv-O3d" secondAttribute="bottom" id="abm-5T-NV0"/>
+                <constraint firstItem="dXQ-Hf-Db2" firstAttribute="top" secondItem="G9O-hv-O3d" secondAttribute="bottom" id="k8f-rB-UuX"/>
+            </constraints>
+            <point key="canvasLocation" x="97" y="90"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
