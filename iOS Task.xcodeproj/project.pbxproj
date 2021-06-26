@@ -21,6 +21,38 @@
 		B3D97AA126878CBE009A2481 /* SearchInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AA026878CBE009A2481 /* SearchInteractor.swift */; };
 		B3D97AA526878DA2009A2481 /* SearchResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AA426878DA2009A2481 /* SearchResult.swift */; };
 		B3D97AA826878E74009A2481 /* SearchConfigurator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AA726878E74009A2481 /* SearchConfigurator.swift */; };
+		B3D97AAE26879D69009A2481 /* DocumentDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AAD26879D69009A2481 /* DocumentDetailsViewController.swift */; };
+		B3D97AB326879E14009A2481 /* DocumentDetailsPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AB226879E14009A2481 /* DocumentDetailsPresenter.swift */; };
+		B3D97AB526879E5B009A2481 /* TitleTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = B3D97AB426879E5B009A2481 /* TitleTableViewCell.xib */; };
+		B3D97AB726879E75009A2481 /* TitleTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AB626879E75009A2481 /* TitleTableViewCell.swift */; };
+		B3D97AB926879E94009A2481 /* CoverTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = B3D97AB826879E94009A2481 /* CoverTableViewCell.xib */; };
+		B3D97ABB26879EB8009A2481 /* CoverTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97ABA26879EB8009A2481 /* CoverTableViewCell.swift */; };
+		B3D97ABE26879FEA009A2481 /* DocumentDetailsConfigurator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97ABD26879FEA009A2481 /* DocumentDetailsConfigurator.swift */; };
+		B3D97AC02687A30E009A2481 /* DocumentDetailsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = B3D97ABF2687A30E009A2481 /* DocumentDetailsViewController.xib */; };
+		B3D97AE22687A58E009A2481 /* SearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AC22687A58E009A2481 /* SearchViewController.swift */; };
+		B3D97AE52687A58E009A2481 /* SearchResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AC52687A58E009A2481 /* SearchResult.swift */; };
+		B3D97AE62687A58E009A2481 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B3D97AC72687A58E009A2481 /* Assets.xcassets */; };
+		B3D97AE72687A58E009A2481 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B3D97AC82687A58E009A2481 /* LaunchScreen.storyboard */; };
+		B3D97AE82687A58E009A2481 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97ACA2687A58E009A2481 /* AppDelegate.swift */; };
+		B3D97AEA2687A58E009A2481 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97ACC2687A58E009A2481 /* SceneDelegate.swift */; };
+		B3D97AEB2687A58E009A2481 /* DocumentDetailsConfigurator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97ACD2687A58E009A2481 /* DocumentDetailsConfigurator.swift */; };
+		B3D97AEC2687A58E009A2481 /* NetworkInterface.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97ACF2687A58E009A2481 /* NetworkInterface.swift */; };
+		B3D97AED2687A58E009A2481 /* CoreNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AD02687A58E009A2481 /* CoreNetwork.swift */; };
+		B3D97AEE2687A58E009A2481 /* NetworkAdaptor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AD22687A58E009A2481 /* NetworkAdaptor.swift */; };
+		B3D97AEF2687A58E009A2481 /* HostService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AD32687A58E009A2481 /* HostService.swift */; };
+		B3D97AF02687A58E009A2481 /* DocumentDetailsPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AD42687A58E009A2481 /* DocumentDetailsPresenter.swift */; };
+		B3D97AF12687A58E009A2481 /* TitleTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = B3D97AD52687A58E009A2481 /* TitleTableViewCell.xib */; };
+		B3D97AF22687A58E009A2481 /* CoverTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = B3D97AD62687A58E009A2481 /* CoverTableViewCell.xib */; };
+		B3D97AF32687A58E009A2481 /* SearchInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AD72687A58E009A2481 /* SearchInteractor.swift */; };
+		B3D97AF42687A58E009A2481 /* DocumentTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AD82687A58E009A2481 /* DocumentTableViewCell.swift */; };
+		B3D97AF52687A58E009A2481 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97ADA2687A58E009A2481 /* ViewController.swift */; };
+		B3D97AF62687A58E009A2481 /* UITableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97ADB2687A58E009A2481 /* UITableView.swift */; };
+		B3D97AF72687A58E009A2481 /* SearchPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97ADC2687A58E009A2481 /* SearchPresenter.swift */; };
+		B3D97AF82687A58E009A2481 /* SearchConfigurator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97ADD2687A58E009A2481 /* SearchConfigurator.swift */; };
+		B3D97AF92687A58E009A2481 /* DocumentTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = B3D97ADE2687A58E009A2481 /* DocumentTableViewCell.xib */; };
+		B3D97AFA2687A58E009A2481 /* SearchViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = B3D97ADF2687A58E009A2481 /* SearchViewController.xib */; };
+		B3D97AFB2687A58E009A2481 /* CoverTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AE02687A58E009A2481 /* CoverTableViewCell.swift */; };
+		B3D97AFC2687A58E009A2481 /* TitleTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AE12687A58E009A2481 /* TitleTableViewCell.swift */; };
 		B3EDA26C26861714005A6A78 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3EDA26B26861714005A6A78 /* AppDelegate.swift */; };
 		B3EDA26E26861714005A6A78 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3EDA26D26861714005A6A78 /* SceneDelegate.swift */; };
 		B3EDA27526861716005A6A78 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B3EDA27426861716005A6A78 /* Assets.xcassets */; };
@@ -61,6 +93,39 @@
 		B3D97AA026878CBE009A2481 /* SearchInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchInteractor.swift; sourceTree = "<group>"; };
 		B3D97AA426878DA2009A2481 /* SearchResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchResult.swift; sourceTree = "<group>"; };
 		B3D97AA726878E74009A2481 /* SearchConfigurator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchConfigurator.swift; sourceTree = "<group>"; };
+		B3D97AAD26879D69009A2481 /* DocumentDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentDetailsViewController.swift; sourceTree = "<group>"; };
+		B3D97AB226879E14009A2481 /* DocumentDetailsPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentDetailsPresenter.swift; sourceTree = "<group>"; };
+		B3D97AB426879E5B009A2481 /* TitleTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = TitleTableViewCell.xib; sourceTree = "<group>"; };
+		B3D97AB626879E75009A2481 /* TitleTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleTableViewCell.swift; sourceTree = "<group>"; };
+		B3D97AB826879E94009A2481 /* CoverTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CoverTableViewCell.xib; sourceTree = "<group>"; };
+		B3D97ABA26879EB8009A2481 /* CoverTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverTableViewCell.swift; sourceTree = "<group>"; };
+		B3D97ABD26879FEA009A2481 /* DocumentDetailsConfigurator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentDetailsConfigurator.swift; sourceTree = "<group>"; };
+		B3D97ABF2687A30E009A2481 /* DocumentDetailsViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = DocumentDetailsViewController.xib; sourceTree = "<group>"; };
+		B3D97AC22687A58E009A2481 /* SearchViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SearchViewController.swift; sourceTree = "<group>"; };
+		B3D97AC52687A58E009A2481 /* SearchResult.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SearchResult.swift; sourceTree = "<group>"; };
+		B3D97AC72687A58E009A2481 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B3D97AC92687A58E009A2481 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		B3D97ACA2687A58E009A2481 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B3D97ACB2687A58E009A2481 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B3D97ACC2687A58E009A2481 /* SceneDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		B3D97ACD2687A58E009A2481 /* DocumentDetailsConfigurator.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DocumentDetailsConfigurator.swift; sourceTree = "<group>"; };
+		B3D97ACF2687A58E009A2481 /* NetworkInterface.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkInterface.swift; sourceTree = "<group>"; };
+		B3D97AD02687A58E009A2481 /* CoreNetwork.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CoreNetwork.swift; sourceTree = "<group>"; };
+		B3D97AD22687A58E009A2481 /* NetworkAdaptor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkAdaptor.swift; sourceTree = "<group>"; };
+		B3D97AD32687A58E009A2481 /* HostService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HostService.swift; sourceTree = "<group>"; };
+		B3D97AD42687A58E009A2481 /* DocumentDetailsPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DocumentDetailsPresenter.swift; sourceTree = "<group>"; };
+		B3D97AD52687A58E009A2481 /* TitleTableViewCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = TitleTableViewCell.xib; sourceTree = "<group>"; };
+		B3D97AD62687A58E009A2481 /* CoverTableViewCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CoverTableViewCell.xib; sourceTree = "<group>"; };
+		B3D97AD72687A58E009A2481 /* SearchInteractor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SearchInteractor.swift; sourceTree = "<group>"; };
+		B3D97AD82687A58E009A2481 /* DocumentTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DocumentTableViewCell.swift; sourceTree = "<group>"; };
+		B3D97ADA2687A58E009A2481 /* ViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		B3D97ADB2687A58E009A2481 /* UITableView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UITableView.swift; sourceTree = "<group>"; };
+		B3D97ADC2687A58E009A2481 /* SearchPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SearchPresenter.swift; sourceTree = "<group>"; };
+		B3D97ADD2687A58E009A2481 /* SearchConfigurator.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SearchConfigurator.swift; sourceTree = "<group>"; };
+		B3D97ADE2687A58E009A2481 /* DocumentTableViewCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = DocumentTableViewCell.xib; sourceTree = "<group>"; };
+		B3D97ADF2687A58E009A2481 /* SearchViewController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SearchViewController.xib; sourceTree = "<group>"; };
+		B3D97AE02687A58E009A2481 /* CoverTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CoverTableViewCell.swift; sourceTree = "<group>"; };
+		B3D97AE12687A58E009A2481 /* TitleTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TitleTableViewCell.swift; sourceTree = "<group>"; };
 		B3EDA26826861714005A6A78 /* iOS Task.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "iOS Task.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		B3EDA26B26861714005A6A78 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		B3EDA26D26861714005A6A78 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -131,11 +196,8 @@
 		B3D97A9126878B8B009A2481 /* Modules */ = {
 			isa = PBXGroup;
 			children = (
-				B3D97AA226878D6E009A2481 /* Entity */,
-				B3D97A9C26878C77009A2481 /* presenter */,
-				B3D97A9F26878CA3009A2481 /* Interactor */,
-				B3D97A9226878B94009A2481 /* View */,
-				B3D97AA626878E4D009A2481 /* Configurator */,
+				B3D97AA926879203009A2481 /* Search */,
+				B3D97AAA26879223009A2481 /* DocumentDetails */,
 			);
 			name = Modules;
 			sourceTree = "<group>";
@@ -189,6 +251,130 @@
 				B3D97AA726878E74009A2481 /* SearchConfigurator.swift */,
 			);
 			name = Configurator;
+			sourceTree = "<group>";
+		};
+		B3D97AA926879203009A2481 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97AA226878D6E009A2481 /* Entity */,
+				B3D97A9C26878C77009A2481 /* presenter */,
+				B3D97A9F26878CA3009A2481 /* Interactor */,
+				B3D97A9226878B94009A2481 /* View */,
+				B3D97AA626878E4D009A2481 /* Configurator */,
+			);
+			name = Search;
+			sourceTree = "<group>";
+		};
+		B3D97AAA26879223009A2481 /* DocumentDetails */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97AB126879DFB009A2481 /* Presenter */,
+				B3D97AAB26879D4B009A2481 /* View */,
+				B3D97ABC26879FD5009A2481 /* Configurator */,
+			);
+			name = DocumentDetails;
+			sourceTree = "<group>";
+		};
+		B3D97AAB26879D4B009A2481 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97AAC26879D52009A2481 /* Cell */,
+				B3D97AAD26879D69009A2481 /* DocumentDetailsViewController.swift */,
+				B3D97ABF2687A30E009A2481 /* DocumentDetailsViewController.xib */,
+				B3D97AC12687A58E009A2481 /* iOS Task */,
+			);
+			name = View;
+			sourceTree = "<group>";
+		};
+		B3D97AAC26879D52009A2481 /* Cell */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97AB426879E5B009A2481 /* TitleTableViewCell.xib */,
+				B3D97AB626879E75009A2481 /* TitleTableViewCell.swift */,
+				B3D97AB826879E94009A2481 /* CoverTableViewCell.xib */,
+				B3D97ABA26879EB8009A2481 /* CoverTableViewCell.swift */,
+			);
+			name = Cell;
+			sourceTree = "<group>";
+		};
+		B3D97AB126879DFB009A2481 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97AB226879E14009A2481 /* DocumentDetailsPresenter.swift */,
+			);
+			name = Presenter;
+			sourceTree = "<group>";
+		};
+		B3D97ABC26879FD5009A2481 /* Configurator */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97ABD26879FEA009A2481 /* DocumentDetailsConfigurator.swift */,
+			);
+			name = Configurator;
+			sourceTree = "<group>";
+		};
+		B3D97AC12687A58E009A2481 /* iOS Task */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97AC22687A58E009A2481 /* SearchViewController.swift */,
+				B3D97AC52687A58E009A2481 /* SearchResult.swift */,
+				B3D97AC62687A58E009A2481 /* Resources */,
+				B3D97ACD2687A58E009A2481 /* DocumentDetailsConfigurator.swift */,
+				B3D97ACE2687A58E009A2481 /* Network */,
+				B3D97AD42687A58E009A2481 /* DocumentDetailsPresenter.swift */,
+				B3D97AD52687A58E009A2481 /* TitleTableViewCell.xib */,
+				B3D97AD62687A58E009A2481 /* CoverTableViewCell.xib */,
+				B3D97AD72687A58E009A2481 /* SearchInteractor.swift */,
+				B3D97AD82687A58E009A2481 /* DocumentTableViewCell.swift */,
+				B3D97AD92687A58E009A2481 /* Extensions */,
+				B3D97ADC2687A58E009A2481 /* SearchPresenter.swift */,
+				B3D97ADD2687A58E009A2481 /* SearchConfigurator.swift */,
+				B3D97ADE2687A58E009A2481 /* DocumentTableViewCell.xib */,
+				B3D97ADF2687A58E009A2481 /* SearchViewController.xib */,
+				B3D97AE02687A58E009A2481 /* CoverTableViewCell.swift */,
+				B3D97AE12687A58E009A2481 /* TitleTableViewCell.swift */,
+			);
+			name = "iOS Task";
+			sourceTree = "<group>";
+		};
+		B3D97AC62687A58E009A2481 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97AC72687A58E009A2481 /* Assets.xcassets */,
+				B3D97AC82687A58E009A2481 /* LaunchScreen.storyboard */,
+				B3D97ACA2687A58E009A2481 /* AppDelegate.swift */,
+				B3D97ACB2687A58E009A2481 /* Info.plist */,
+				B3D97ACC2687A58E009A2481 /* SceneDelegate.swift */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B3D97ACE2687A58E009A2481 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97ACF2687A58E009A2481 /* NetworkInterface.swift */,
+				B3D97AD02687A58E009A2481 /* CoreNetwork.swift */,
+				B3D97AD12687A58E009A2481 /* NetworkAdaptor */,
+				B3D97AD32687A58E009A2481 /* HostService.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		B3D97AD12687A58E009A2481 /* NetworkAdaptor */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97AD22687A58E009A2481 /* NetworkAdaptor.swift */,
+			);
+			path = NetworkAdaptor;
+			sourceTree = "<group>";
+		};
+		B3D97AD92687A58E009A2481 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97ADA2687A58E009A2481 /* ViewController.swift */,
+				B3D97ADB2687A58E009A2481 /* UITableView.swift */,
+			);
+			path = Extensions;
 			sourceTree = "<group>";
 		};
 		B3EDA25F26861714005A6A78 = {
@@ -355,10 +541,19 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B3D97AF12687A58E009A2481 /* TitleTableViewCell.xib in Resources */,
+				B3D97AB526879E5B009A2481 /* TitleTableViewCell.xib in Resources */,
+				B3D97AF22687A58E009A2481 /* CoverTableViewCell.xib in Resources */,
+				B3D97AF92687A58E009A2481 /* DocumentTableViewCell.xib in Resources */,
 				B3D97A9726878BE5009A2481 /* DocumentTableViewCell.xib in Resources */,
+				B3D97AE72687A58E009A2481 /* LaunchScreen.storyboard in Resources */,
 				B3EDA27826861716005A6A78 /* LaunchScreen.storyboard in Resources */,
+				B3D97AFA2687A58E009A2481 /* SearchViewController.xib in Resources */,
+				B3D97AB926879E94009A2481 /* CoverTableViewCell.xib in Resources */,
 				B3D97A9B26878C2F009A2481 /* SearchViewController.xib in Resources */,
 				B3EDA27526861716005A6A78 /* Assets.xcassets in Resources */,
+				B3D97AE62687A58E009A2481 /* Assets.xcassets in Resources */,
+				B3D97AC02687A30E009A2481 /* DocumentDetailsViewController.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -383,20 +578,43 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B3D97AF82687A58E009A2481 /* SearchConfigurator.swift in Sources */,
+				B3D97AE52687A58E009A2481 /* SearchResult.swift in Sources */,
 				B3D97A9E26878C97009A2481 /* SearchPresenter.swift in Sources */,
 				B3D97A9926878C24009A2481 /* SearchViewController.swift in Sources */,
 				B3D97A8526878AAB009A2481 /* NetworkAdaptor.swift in Sources */,
+				B3D97AF02687A58E009A2481 /* DocumentDetailsPresenter.swift in Sources */,
+				B3D97AFB2687A58E009A2481 /* CoverTableViewCell.swift in Sources */,
 				B3EDA26C26861714005A6A78 /* AppDelegate.swift in Sources */,
 				B3EDA26E26861714005A6A78 /* SceneDelegate.swift in Sources */,
+				B3D97AEC2687A58E009A2481 /* NetworkInterface.swift in Sources */,
+				B3D97AEB2687A58E009A2481 /* DocumentDetailsConfigurator.swift in Sources */,
+				B3D97AB726879E75009A2481 /* TitleTableViewCell.swift in Sources */,
 				B3D97A8926878AF4009A2481 /* CoreNetwork.swift in Sources */,
+				B3D97AF62687A58E009A2481 /* UITableView.swift in Sources */,
+				B3D97AB326879E14009A2481 /* DocumentDetailsPresenter.swift in Sources */,
 				B3D97AA126878CBE009A2481 /* SearchInteractor.swift in Sources */,
 				B3D97AA526878DA2009A2481 /* SearchResult.swift in Sources */,
+				B3D97AE22687A58E009A2481 /* SearchViewController.swift in Sources */,
+				B3D97AF52687A58E009A2481 /* ViewController.swift in Sources */,
 				B3D97AA826878E74009A2481 /* SearchConfigurator.swift in Sources */,
 				B3D97A8E26878B62009A2481 /* ViewController.swift in Sources */,
 				B3D97A9026878B76009A2481 /* UITableView.swift in Sources */,
+				B3D97AAE26879D69009A2481 /* DocumentDetailsViewController.swift in Sources */,
 				B3D97A8B26878B0B009A2481 /* NetworkInterface.swift in Sources */,
+				B3D97AEF2687A58E009A2481 /* HostService.swift in Sources */,
 				B3D97A9526878BC2009A2481 /* DocumentTableViewCell.swift in Sources */,
 				B3D97A8726878AD6009A2481 /* HostService.swift in Sources */,
+				B3D97AED2687A58E009A2481 /* CoreNetwork.swift in Sources */,
+				B3D97AF42687A58E009A2481 /* DocumentTableViewCell.swift in Sources */,
+				B3D97AF72687A58E009A2481 /* SearchPresenter.swift in Sources */,
+				B3D97ABE26879FEA009A2481 /* DocumentDetailsConfigurator.swift in Sources */,
+				B3D97ABB26879EB8009A2481 /* CoverTableViewCell.swift in Sources */,
+				B3D97AEE2687A58E009A2481 /* NetworkAdaptor.swift in Sources */,
+				B3D97AF32687A58E009A2481 /* SearchInteractor.swift in Sources */,
+				B3D97AFC2687A58E009A2481 /* TitleTableViewCell.swift in Sources */,
+				B3D97AE82687A58E009A2481 /* AppDelegate.swift in Sources */,
+				B3D97AEA2687A58E009A2481 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -432,6 +650,14 @@
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
+		B3D97AC82687A58E009A2481 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				B3D97AC92687A58E009A2481 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
 		B3EDA27626861716005A6A78 /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (

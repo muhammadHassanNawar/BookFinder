@@ -115,6 +115,12 @@ extension SearchViewController: UITableViewDataSource, UITableViewDelegate {
     }
     
     func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
+        let document = documents[indexPath.row]
+        guard let viewController = DocumentDetailsViewController.loadFromNib() else { return }
+        DocumentDetailsConfigurator()
+            .configureModule(viewController: viewController,
+                             selectedDocument: document, delegate: self)
+        self.navigationController?.pushViewController(viewController, animated: true)
     }
     
     func getConfiguredDocumentCell(tableView: UITableView, for index: IndexPath) -> UITableViewCell {
@@ -135,3 +141,10 @@ extension SearchViewController: UITableViewDataSource, UITableViewDelegate {
     }
 }
 
+extension SearchViewController: SelectTitleOrAunthorDelegate {
+    func didSelectTitle(title: String) {
+    }
+    
+    func didSelectAuther(author: String) {
+    }
+}
