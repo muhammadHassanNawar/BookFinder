@@ -19,6 +19,8 @@
 		B3D97A9B26878C2F009A2481 /* SearchViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = B3D97A9A26878C2F009A2481 /* SearchViewController.xib */; };
 		B3D97A9E26878C97009A2481 /* SearchPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97A9D26878C97009A2481 /* SearchPresenter.swift */; };
 		B3D97AA126878CBE009A2481 /* SearchInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AA026878CBE009A2481 /* SearchInteractor.swift */; };
+		B3D97AA526878DA2009A2481 /* SearchResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AA426878DA2009A2481 /* SearchResult.swift */; };
+		B3D97AA826878E74009A2481 /* SearchConfigurator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D97AA726878E74009A2481 /* SearchConfigurator.swift */; };
 		B3EDA26C26861714005A6A78 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3EDA26B26861714005A6A78 /* AppDelegate.swift */; };
 		B3EDA26E26861714005A6A78 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3EDA26D26861714005A6A78 /* SceneDelegate.swift */; };
 		B3EDA27526861716005A6A78 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B3EDA27426861716005A6A78 /* Assets.xcassets */; };
@@ -57,6 +59,8 @@
 		B3D97A9A26878C2F009A2481 /* SearchViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SearchViewController.xib; sourceTree = "<group>"; };
 		B3D97A9D26878C97009A2481 /* SearchPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchPresenter.swift; sourceTree = "<group>"; };
 		B3D97AA026878CBE009A2481 /* SearchInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchInteractor.swift; sourceTree = "<group>"; };
+		B3D97AA426878DA2009A2481 /* SearchResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchResult.swift; sourceTree = "<group>"; };
+		B3D97AA726878E74009A2481 /* SearchConfigurator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchConfigurator.swift; sourceTree = "<group>"; };
 		B3EDA26826861714005A6A78 /* iOS Task.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "iOS Task.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		B3EDA26B26861714005A6A78 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		B3EDA26D26861714005A6A78 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -127,9 +131,11 @@
 		B3D97A9126878B8B009A2481 /* Modules */ = {
 			isa = PBXGroup;
 			children = (
-				B3D97A9F26878CA3009A2481 /* Interactor */,
+				B3D97AA226878D6E009A2481 /* Entity */,
 				B3D97A9C26878C77009A2481 /* presenter */,
+				B3D97A9F26878CA3009A2481 /* Interactor */,
 				B3D97A9226878B94009A2481 /* View */,
+				B3D97AA626878E4D009A2481 /* Configurator */,
 			);
 			name = Modules;
 			sourceTree = "<group>";
@@ -169,6 +175,22 @@
 			name = Interactor;
 			sourceTree = "<group>";
 		};
+		B3D97AA226878D6E009A2481 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97AA426878DA2009A2481 /* SearchResult.swift */,
+			);
+			name = Entity;
+			sourceTree = "<group>";
+		};
+		B3D97AA626878E4D009A2481 /* Configurator */ = {
+			isa = PBXGroup;
+			children = (
+				B3D97AA726878E74009A2481 /* SearchConfigurator.swift */,
+			);
+			name = Configurator;
+			sourceTree = "<group>";
+		};
 		B3EDA25F26861714005A6A78 = {
 			isa = PBXGroup;
 			children = (
@@ -192,10 +214,10 @@
 		B3EDA26A26861714005A6A78 /* iOS Task */ = {
 			isa = PBXGroup;
 			children = (
-				B3D97A9126878B8B009A2481 /* Modules */,
 				B3D97A8C26878B45009A2481 /* Extensions */,
 				B3D97A8226878745009A2481 /* Network */,
 				B3EDA29B26861730005A6A78 /* Resources */,
+				B3D97A9126878B8B009A2481 /* Modules */,
 			);
 			path = "iOS Task";
 			sourceTree = "<group>";
@@ -368,6 +390,8 @@
 				B3EDA26E26861714005A6A78 /* SceneDelegate.swift in Sources */,
 				B3D97A8926878AF4009A2481 /* CoreNetwork.swift in Sources */,
 				B3D97AA126878CBE009A2481 /* SearchInteractor.swift in Sources */,
+				B3D97AA526878DA2009A2481 /* SearchResult.swift in Sources */,
+				B3D97AA826878E74009A2481 /* SearchConfigurator.swift in Sources */,
 				B3D97A8E26878B62009A2481 /* ViewController.swift in Sources */,
 				B3D97A9026878B76009A2481 /* UITableView.swift in Sources */,
 				B3D97A8B26878B0B009A2481 /* NetworkInterface.swift in Sources */,

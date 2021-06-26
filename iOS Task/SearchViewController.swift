@@ -2,16 +2,24 @@
 //  SearchViewController.swift
 //  iOS Task
 //
-//  Created by Mohamed Hassan Nawar on 26/06/2021.
+//  Created by Mohamed Hassan Nawar on 25/06/2021.
 //
 
 import UIKit
 
 protocol SearchView: AnyObject {
+    func showMessage(text: String)
+    func showSearchResults(with results: [Document])
+    func hideLoadingView()
+    func showLoadingView()
+    func dismissKeyboard()
+    func removeSearchbarText()
+    func updateSearchBarText(text: String)
 }
 
 class SearchViewController: UIViewController {
     var presenter: SearchPresenter?
+    var documents: [Document] = []
     @IBOutlet weak var loadingView: UIActivityIndicatorView!
     @IBOutlet weak var searchTermsField: UISearchBar!
     @IBOutlet weak var documentsTableView: UITableView!{
@@ -26,7 +34,6 @@ class SearchViewController: UIViewController {
         setupSearchBar()
     }
 }
-
 
 extension SearchViewController: UISearchBarDelegate {
     func setupSearchBar() {
@@ -48,22 +55,72 @@ extension SearchViewController: UISearchBarDelegate {
     }
     
     @objc func clickCancelButtonOnKeyboard() {
-        print("click cancel")
+        presenter?.didClickKeyboardCancelButton()
+    }
+    
+    func searchBarSearchButtonClicked(_ searchBar: UISearchBar) {
+        guard let text = searchBar.text else { return }
+        presenter?.didPressSearch(searchText: text)
+    }
+    
+    func searchBarCancelButtonClicked(_ searchBar: UISearchBar) {
+        presenter?.searchBarCancelButtonClicked()
     }
 }
 
+extension SearchViewController: SearchView {
+    func updateSearchBarText(text: String) {
+        self.searchTermsField.text = text
+    }
+    
+    func dismissKeyboard() {
+        self.searchTermsField.resignFirstResponder()
+    }
+    
+    func removeSearchbarText() {
+        self.searchTermsField.text = ""
+    }
+    
+    func showMessage(text: String) {
+        self.showMessage(text)
+    }
+    
+    func hideLoadingView() {
+        loadingView.stopAnimating()
+    }
+    
+    func showLoadingView() {
+        loadingView.startAnimating()
+    }
+    
+    func showSearchResults(with results: [Document]) {
+        documents = results
+        self.documentsTableView.reloadData()
+    }
+}
 
 extension SearchViewController: UITableViewDataSource, UITableViewDelegate {
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
-        return 5
+        return documents.count
     }
     
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         return getConfiguredDocumentCell(tableView: tableView, for: indexPath)
     }
     
+    func tableView(_ tableView: UITableView, willDisplay cell: UITableViewCell, forRowAt indexPath: IndexPath) {
+        if indexPath.row == (documents.count) - 1 {
+            presenter?.didScrollToLast()
+        }
+    }
+    
+    func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
+    }
+    
     func getConfiguredDocumentCell(tableView: UITableView, for index: IndexPath) -> UITableViewCell {
+        let document = documents[index.row]
         let cell: DocumentTableViewCell? = tableView.dequeueReusableCell(for: index)
+        cell?.configure(document: document)
         return cell ?? UITableViewCell()
     }
     
