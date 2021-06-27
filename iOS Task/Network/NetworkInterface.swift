@@ -11,6 +11,7 @@ enum RequestMethod: String {
     case GET, POST, PUT, DELETE
 }
 
+/// Request specification to collect all related data to perform a request which contain method type, url and parameters
 struct RequestSpecs<ResponseType: Decodable> {
     let method: RequestMethod
     let urlString: String
@@ -23,6 +24,7 @@ struct RequestSpecs<ResponseType: Decodable> {
         self.parameters = parameters
     }
 }
+
 protocol NetworkingProtocol {
     func request<T: Decodable>(_ specs: RequestSpecs<T>,
                                completionBlock: @escaping (T?, Error?) -> Void)

@@ -7,6 +7,7 @@
 
 import UIKit
 
+// MARK: Regiser view from nibName
 extension UIViewController {
     class var nibName: String {
         return "\(self)"
@@ -17,6 +18,7 @@ extension UIViewController {
     }
 }
 
+// MARK: Show alert message
 extension UIViewController {
     func showMessage(_ text: String) {
         let alert = UIAlertController.init(title: nil, message: text, preferredStyle: .alert)
@@ -25,6 +27,7 @@ extension UIViewController {
     }
 }
 
+// MARK: Customize navigation bar color
 extension UIViewController {
     func setupNavigationBar() {
         self.navigationController?.navigationBar.tintColor = .black

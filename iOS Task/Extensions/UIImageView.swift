@@ -7,7 +7,16 @@
 
 import UIKit
 
+// MARK: Handel Download Image And Progress Indicator
 extension UIImageView {
+    /// Downloading image using URLSession
+    /// - Parameters:
+    ///   - link: The link of image as url
+    ///   - mode: Content mode of image in image view
+    func downloaded(from link: String, contentMode mode: ContentMode = .scaleToFill) {
+        guard let url = URL(string: link) else { return }
+        downloaded(from: url, contentMode: mode)
+    }
     
     func downloaded(from url: URL, contentMode mode: ContentMode = .scaleToFill) {
         contentMode = mode
@@ -27,10 +36,6 @@ extension UIImageView {
             }.resume()
         }
     }
-    func downloaded(from link: String, contentMode mode: ContentMode = .scaleToFill) {
-        guard let url = URL(string: link) else { return }
-        downloaded(from: url, contentMode: mode)
-    }
     
     func stopLoading() {
         stopLoadingAnimation()
@@ -41,6 +46,7 @@ extension UIImageView {
         currentIndicator.stopAnimating()
     }
     
+    /// Adding activity indicator view in image view and start animating while download image
     fileprivate func configureLoadingIndicator() {
         if let currentIndicator = subviews.first as? UIActivityIndicatorView {
             currentIndicator.startAnimating()

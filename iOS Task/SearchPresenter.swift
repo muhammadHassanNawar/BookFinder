@@ -17,6 +17,7 @@ protocol SearchPresenterProtocol: AnyObject {
 }
 
 class SearchPresenter {
+    // MARK: - Private Properties
     private let view: SearchView
     private let interactor: SearchInteractor?
     private var isLoading = false
@@ -32,6 +33,7 @@ class SearchPresenter {
         self.searchType = searchType
     }
     
+    // MARK: - Private methods
     private func loadDocuments(searchType: SearchType, searchText: String, page: Int, completion: (()->Void)? = nil) {
         isLoading = true
         interactor?.loadDocuments(searchType: searchType, page: page, searchText: searchText) { [weak self] (result, error) in
@@ -45,7 +47,12 @@ class SearchPresenter {
         }
     }
     
-    func didLoadDocuments(models: [Document], page: Int) {
+    /// Take array of documents to organize documents and check if there is no more
+    ///  documents to stop loading more and update view with results
+    /// - Parameters:
+    ///   - models: List of documents
+    ///   - page: page number
+    private func didLoadDocuments(models: [Document], page: Int) {
         if page == 1 {
             self.documentModels = models
         } else {
@@ -61,6 +68,7 @@ class SearchPresenter {
     }
 }
 
+// MARK: - Presenter Protocol methods
 extension SearchPresenter: SearchPresenterProtocol {
     func searchBySpecificText(text: String) {
         self.view.updateSearchBarText(text: text)
@@ -95,6 +103,7 @@ extension SearchPresenter: SearchPresenterProtocol {
     }
     
     func didScrollToLast() {
+        // Check if no loading document request fetch or if we not reatch last elelment in search
         guard !isLoading && areThereMoreDocuments else { return }
         view.showLoadingView()
         loadDocuments(searchType: searchType, searchText: searchText, page: currenyPage + 1) {

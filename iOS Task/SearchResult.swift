@@ -24,6 +24,7 @@ struct Document: Codable {
     }
 }
 
+/// Frame of search styles.
 enum SearchType: String {
     case querySearch, documentTitleSearch, authorNameSearch
     var identifier: String {

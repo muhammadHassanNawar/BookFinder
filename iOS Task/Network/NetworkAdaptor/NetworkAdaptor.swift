@@ -8,17 +8,21 @@
 import Foundation
 import Combine
 
-class NetworkAdapter: NetworkingProtocol {
+class NetworkAdapter {
+    // MARK: - private Properties
     private let requestBaseURL: String
     private let requestHeaders: [String: String]
     private var cancellable: Set<AnyCancellable> = []
-    
     
     init(baseURL: String, headers: [String: String]) {
         self.requestBaseURL = baseURL
         self.requestHeaders = headers
     }
     
+    /// Create get request
+    /// - Parameter specs: Get request specifications which contain all related data to request
+    /// - Returns: Query url from attributes in request specifications
+    /// It works in case 'GET' requests only because it used to get query url parameters from parameter added to request specifications
     private func createGetRequest<T>(specs: RequestSpecs<T>) -> URLRequest {
         var components = URLComponents(string: self.requestBaseURL + specs.urlString)!
         components.queryItems = (specs.parameters?.map({ URLQueryItem(name: $0, value:  String(describing: $1))}) ?? [])
@@ -30,6 +34,10 @@ class NetworkAdapter: NetworkingProtocol {
         return request
     }
     
+    /// API sevice request
+    /// - Parameters:
+    ///   - specs: Get request specifications which contain all related data to request
+    ///   - completionBlock: Which contain a value or error message
     func request<T>(_ specs: RequestSpecs<T>, completionBlock: @escaping (T?, Error?) -> Void) where T : Decodable {
         let request = createGetRequest(specs: specs)
         URLSession.shared.dataTaskPublisher(for: request)
@@ -59,3 +67,6 @@ class NetworkAdapter: NetworkingProtocol {
         }
     }
 }
+
+// MARK: - Core Network Use Any Network Adapter That Conform Networking Protocol
+extension NetworkAdapter: NetworkingProtocol {}

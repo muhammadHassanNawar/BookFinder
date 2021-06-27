@@ -18,16 +18,18 @@ protocol SearchView: AnyObject {
 }
 
 class SearchViewController: UIViewController {
+    // MARK: - Properties And Outlets
     var presenter: SearchPresenter?
     var documents: [Document] = []
-    @IBOutlet weak var loadingView: UIActivityIndicatorView!
-    @IBOutlet weak var searchTermsField: UISearchBar!
-    @IBOutlet weak var documentsTableView: UITableView!{
+    @IBOutlet weak private var loadingView: UIActivityIndicatorView!
+    @IBOutlet weak private var searchTermsField: UISearchBar!
+    @IBOutlet weak private var documentsTableView: UITableView!{
         didSet {
             setupTableView()
         }
     }
     
+    // MARK: - Lifecycle Methods
     override func viewDidLoad() {
         super.viewDidLoad()
         self.title = "Documents"
@@ -36,6 +38,7 @@ class SearchViewController: UIViewController {
     }
 }
 
+// MARK: - UI Search Bar Setup And Delegate
 extension SearchViewController: UISearchBarDelegate {
     func setupSearchBar() {
         searchTermsField.delegate = self
@@ -69,6 +72,7 @@ extension SearchViewController: UISearchBarDelegate {
     }
 }
 
+// MARK: - View Protocol
 extension SearchViewController: SearchView {
     func updateSearchBarText(text: String) {
         self.searchTermsField.text = text
@@ -100,6 +104,7 @@ extension SearchViewController: SearchView {
     }
 }
 
+// MARK: - UITableView Data Source
 extension SearchViewController: UITableViewDataSource, UITableViewDelegate {
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
         return documents.count
@@ -142,6 +147,7 @@ extension SearchViewController: UITableViewDataSource, UITableViewDelegate {
     }
 }
 
+// MARK: - Select Title Or Author From Document Details Protocol
 extension SearchViewController: SelectTitleOrAunthorDelegate {
     func didSelectDocumentTitle(title: String) {
         presenter?.didChangeSearchType(searchType: .documentTitleSearch)

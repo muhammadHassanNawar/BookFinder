@@ -8,7 +8,6 @@
 import UIKit
 
 protocol DocumentDetailsView: AnyObject {
-    func showMessage(text: String)
     func getDocumentIsbnsList(with isbns: [String])
     func getDocumentAuthorsNames(with authorName: [String])
     func getDocumentTitle(with title: String)
@@ -20,18 +19,20 @@ protocol SelectTitleOrAunthorDelegate: AnyObject {
 }
 
 class DocumentDetailsViewController: UIViewController {
+    // MARK: - Properties And Outlets
     var presenter: DocumentDetailsPresenter?
     var isbns: [String] = []
     var authors: [String] = []
     var documentTitle: String = ""
     weak var delegate: SelectTitleOrAunthorDelegate?
-    
-    @IBOutlet weak var loadingView: UIActivityIndicatorView!
-    @IBOutlet weak var documentDetailsTableView: UITableView! {
+    @IBOutlet weak private var loadingView: UIActivityIndicatorView!
+    @IBOutlet weak private var documentDetailsTableView: UITableView! {
         didSet {
             setupTableView()
         }
     }
+    
+    // MARK: - Lifecycle Methods
     override func viewDidLoad() {
         super.viewDidLoad()
         self.title = "Document Details"
@@ -40,6 +41,7 @@ class DocumentDetailsViewController: UIViewController {
     }
 }
 
+// MARK: - UITableView Data Source
 extension DocumentDetailsViewController: UITableViewDataSource, UITableViewDelegate {
     
     func numberOfSections(in tableView: UITableView) -> Int {
@@ -126,6 +128,7 @@ extension DocumentDetailsViewController: UITableViewDataSource, UITableViewDeleg
     }
 }
 
+// MARK: - View Protocol
 extension DocumentDetailsViewController: DocumentDetailsView {
     func getDocumentTitle(with title: String) {
         self.documentTitle = title
@@ -140,9 +143,5 @@ extension DocumentDetailsViewController: DocumentDetailsView {
     func getDocumentIsbnsList(with isbns: [String]) {
         self.isbns = isbns
         self.documentDetailsTableView.reloadSections([2], with: .automatic)
-    }
-    
-    func showMessage(text: String) {
-        self.showMessage(text)
     }
 }

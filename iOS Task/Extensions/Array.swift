@@ -7,6 +7,7 @@
 
 import Foundation
 
+// MARK: Return Array of specific count of elements from another array of found
 extension Array {
     func takeElements(elementCount: Int) -> Array {
         if (elementCount > count) {

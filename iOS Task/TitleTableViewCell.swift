@@ -12,9 +12,11 @@ protocol TitleCellView {
 }
 
 class TitleTableViewCell: UITableViewCell {
-    @IBOutlet weak var titleLabel: UILabel!
+    // MARK: - Outlets
+    @IBOutlet weak private var titleLabel: UILabel!
 }
 
+// MARK: - View Protocol
 extension TitleTableViewCell: TitleCellView {
     func configure(title: String) {
         titleLabel.text = title

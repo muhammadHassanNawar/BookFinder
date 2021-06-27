@@ -12,15 +12,18 @@ protocol CoverCellView {
 }
 
 class CoverTableViewCell: UITableViewCell {
-    @IBOutlet weak var isbnImageView: UIImageView!
-    @IBOutlet weak var isbnLabel: UILabel!
+    // MARK: - Outlets
+    @IBOutlet weak private var isbnImageView: UIImageView!
+    @IBOutlet weak private var isbnLabel: UILabel!
     
+    // MARK: - Lifecycle Methods
     override func prepareForReuse() {
         super.prepareForReuse()
         isbnImageView.image = nil
     }
 }
 
+// MARK: - View Protocol
 extension CoverTableViewCell: CoverCellView {
     func configure(isbn: String) {
         isbnLabel.text = isbn

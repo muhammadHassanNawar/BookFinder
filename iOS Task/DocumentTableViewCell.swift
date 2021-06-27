@@ -12,10 +12,12 @@ protocol DocumentsCellView {
 }
 
 class DocumentTableViewCell: UITableViewCell {
-    @IBOutlet weak var documentAuthorLabel: UILabel!
-    @IBOutlet weak var documentTitleLabel: UILabel!
+    // MARK: - Outlets
+    @IBOutlet weak private var documentAuthorLabel: UILabel!
+    @IBOutlet weak private var documentTitleLabel: UILabel!
 }
 
+// MARK: - View Protocol
 extension DocumentTableViewCell: DocumentsCellView {
     func configure(document: Document) {
         documentAuthorLabel.text = document.authorName?.joined(separator: ", ")

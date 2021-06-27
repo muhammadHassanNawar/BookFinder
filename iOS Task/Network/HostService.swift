@@ -8,6 +8,7 @@
 import Foundation
 
 struct HostService {
+    // MARK: - static Properties And Methods
     static var headers: [String: String] { [:] }
     
     static func getBaseURL() -> String {

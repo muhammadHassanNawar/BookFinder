@@ -8,6 +8,8 @@
 import Foundation
 
 class DocumentDetailsConfigurator {
+    /// Configure the requirements and dependencies of this DocumentDetailsViewController
+    /// - Parameter viewController: DocumentDetailsViewController
     func configureModule(viewController: DocumentDetailsViewController,
                          selectedDocument: Document,
                          delegate: SelectTitleOrAunthorDelegate?) {

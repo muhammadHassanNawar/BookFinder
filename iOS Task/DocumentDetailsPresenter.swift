@@ -12,6 +12,7 @@ protocol DocumentDetailsPresenterProtocol: AnyObject {
 }
 
 class DocumentDetailsPresenter {
+    // MARK: - Private Properties
     private let view: DocumentDetailsView
     private var document: Document
     private let isbnLimit = 5
@@ -21,31 +22,30 @@ class DocumentDetailsPresenter {
     }
 }
 
+// MARK: - Presenter Protocol methods
 extension DocumentDetailsPresenter: DocumentDetailsPresenterProtocol {
     func viewDidLoad() {
-        showDocumentTitle()
-        showDocumentAuthors()
-        showDocumentIsbns()
+        showDocumentTitle(title: document.title)
+        showDocumentAuthors(authorsNames: document.authorName)
+        showDocumentIsbns(isbns: getFirstFiveIsbns(isbns: document.isbn))
     }
     
-    func showDocumentTitle() {
-        if let title = document.title {
-            view.getDocumentTitle(with: title)
-        }
+    func showDocumentTitle(title: String?) {
+        guard let title = title else { return }
+        view.getDocumentTitle(with: title)
     }
     
-    func showDocumentAuthors() {
-        if let authorName = document.authorName {
-            view.getDocumentAuthorsNames(with: authorName)
-        }
+    func showDocumentAuthors(authorsNames: [String]?) {
+        guard let authorName = authorsNames else { return }
+        view.getDocumentAuthorsNames(with: authorName)
     }
     
-    func showDocumentIsbns() {
-        guard let isbns = getFirstFiveIsbns()  else {return }
+    func showDocumentIsbns(isbns: [String]?) {
+        guard let isbns = isbns  else {return }
         self.view.getDocumentIsbnsList(with: isbns)
     }
     
-    func getFirstFiveIsbns() -> [String]? {
-        return document.isbn?.takeElements(elementCount: isbnLimit)
+    func getFirstFiveIsbns(isbns: [String]?) -> [String]? {
+        return isbns?.takeElements(elementCount: isbnLimit)
     }
 }

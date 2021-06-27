@@ -8,6 +8,8 @@
 import Foundation
 
 class SearchConfigurator {
+    /// Configure the requirements and dependencies of this SearchViewController
+    /// - Parameter viewController: SearchViewController
     func configure(viewController: SearchViewController) {
         let coreNetwork = CoreNetwork()
         let interactor = SearchInteractor(coreNetwork: coreNetwork)
