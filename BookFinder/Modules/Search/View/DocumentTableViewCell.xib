@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="18122" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="18093"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="ye6-Nm-N2j" customClass="DocumentTableViewCell" customModule="BookFinder" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="321" height="84"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="ye6-Nm-N2j" id="ZZR-lj-94A">
+                <rect key="frame" x="0.0" y="0.0" width="321" height="84"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="cVr-Im-gVw" customClass="CoverImageView" customModule="BookFinder" customModuleProvider="target">
+                        <rect key="frame" x="10" y="10" width="44" height="64"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="44" id="cVr-Wd-001"/>
+                            <constraint firstAttribute="height" constant="64" id="cVr-Ht-002"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bCe-OT-QZf">
+                        <rect key="frame" x="66" y="10" width="245" height="20.5"/>
+                        <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                        <color key="textColor" systemColor="labelColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ObZ-nd-2wf">
+                        <rect key="frame" x="66" y="35.5" width="245" height="18"/>
+                        <fontDescription key="fontDescription" style="UICTFontTextStyleSubhead"/>
+                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="bCe-OT-QZf" firstAttribute="leading" secondItem="cVr-Im-gVw" secondAttribute="trailing" constant="12" id="0KU-Fh-Nfd"/>
+                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="ObZ-nd-2wf" secondAttribute="bottom" constant="10" id="5se-08-c1S"/>
+                    <constraint firstItem="cVr-Im-gVw" firstAttribute="leading" secondItem="ZZR-lj-94A" secondAttribute="leading" constant="16" id="cVr-Ld-003"/>
+                    <constraint firstItem="cVr-Im-gVw" firstAttribute="top" secondItem="ZZR-lj-94A" secondAttribute="top" constant="10" id="cVr-Tp-004"/>
+                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="cVr-Im-gVw" secondAttribute="bottom" constant="10" id="cVr-Bt-005"/>
+                    <constraint firstItem="bCe-OT-QZf" firstAttribute="top" secondItem="ZZR-lj-94A" secondAttribute="top" constant="10" id="KCc-IS-N42"/>
+                    <constraint firstItem="ObZ-nd-2wf" firstAttribute="leading" secondItem="cVr-Im-gVw" secondAttribute="trailing" constant="12" id="MUg-w8-76o"/>
+                    <constraint firstAttribute="trailing" secondItem="bCe-OT-QZf" secondAttribute="trailing" constant="16" id="Q1f-18-xRJ"/>
+                    <constraint firstAttribute="trailing" secondItem="ObZ-nd-2wf" secondAttribute="trailing" constant="16" id="WaL-tQ-a8A"/>
+                    <constraint firstItem="ObZ-nd-2wf" firstAttribute="top" secondItem="bCe-OT-QZf" secondAttribute="bottom" constant="5" id="hKI-uJ-yvu"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="9CH-sr-caB"/>
+            <connections>
+                <outlet property="coverImageView" destination="cVr-Im-gVw" id="cVr-Ot-006"/>
+                <outlet property="documentAuthorLabel" destination="ObZ-nd-2wf" id="Mtd-GI-8nx"/>
+                <outlet property="documentTitleLabel" destination="bCe-OT-QZf" id="uJ1-vE-5xO"/>
+            </connections>
+            <point key="canvasLocation" x="138.40579710144928" y="95.424107142857139"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="labelColor">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

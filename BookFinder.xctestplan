@@ -1,0 +1,33 @@
+{
+  "configurations": [
+    {
+      "id": "6E0B6C1C-2B54-4C0E-9C55-6F5E0C9C7A11",
+      "name": "Default",
+      "options": {}
+    }
+  ],
+  "defaultOptions": {
+    "targetForVariableExpansion": {
+      "containerPath": "container:BookFinder.xcodeproj",
+      "identifier": "B3EDA26726861714005A6A78",
+      "name": "BookFinder"
+    }
+  },
+  "testTargets": [
+    {
+      "target": {
+        "containerPath": "container:BookFinder.xcodeproj",
+        "identifier": "B3EDA27D26861716005A6A78",
+        "name": "BookFinderTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:BookFinder.xcodeproj",
+        "identifier": "B3EDA28826861716005A6A78",
+        "name": "BookFinderUITests"
+      }
+    }
+  ],
+  "version": 1
+}
